@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Memory Flip Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="memory.css" />
+  <script defer src="memory.js"></script>
+</head>
+<body>
+  <a class="back" href="/index.html#projects"><i class="fa-solid fa-arrow-left"></i> Back</a>
+  <div class="wrap">
+    <header>
+      <h1>Memory <span>Flip</span></h1>
+      <div class="stats">
+        <div>Moves: <strong id="moves">0</strong></div>
+        <div>Time: <strong id="time">00:00</strong></div>
+        <button id="restart"><i class="fa-solid fa-rotate"></i> Restart</button>
+      </div>
+    </header>
+    <div class="grid" id="grid" aria-live="polite"></div>
+    <div class="win" id="win" hidden>
+      <h2>Nice! You matched them all 🎉</h2>
+      <p><span id="finalMoves">0</span> moves • <span id="finalTime">00:00</span></p>
+      <button id="again">Play again</button>
+    </div>
+  </div>
+</body>
+</html>

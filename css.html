@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Css — Guides</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+    <script defer src="/assets/js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/index.html">
+      <span class="brand-mark"><i class="fa-solid fa-code"></i></span>
+      <span class="brand-text">YourDev</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/index.html#about">About</a>
+      <a href="/index.html#skills">Skills</a>
+      <a href="/index.html#projects">Projects</a>
+      <a href="/index.html#contact">Contact</a>
+      <div class="divider"></div>
+      <a href="/fullstack.html">Fullstack</a>
+      <a href="/html.html">HTML</a>
+      <a href="/css.html">CSS</a>
+      <a href="/bootstrap.html">Bootstrap</a>
+      <a href="/javascript.html">JavaScript</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main class="section">
+  <div class="container">
+    <h1>Css</h1>
+    <article class="card" style="margin-top:1rem;">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-gradient-fb shadow-md sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Nischal Acharya <span class="text-primary-emphasis">ePortfolio</span></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link " href="fullstack.html">Full&nbsp;Stack</a></li>
+            <li class="nav-item"><a class="nav-link " href="html.html">HTML</a></li>
+            <li class="nav-item"><a class="nav-link active" href="css.html">CSS</a></li>
+            <li class="nav-item"><a class="nav-link " href="bootstrap.html">Bootstrap</a></li>
+            <li class="nav-item"><a class="nav-link " href="javascript.html">JavaScript</a></li>
+            <li class="nav-item ms-lg-3">
+              <a class="btn btn-outline-light btn-sm" href="projects/tictactoe/tictactoe.html">Tic&nbsp;Tac&nbsp;Toe</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+      <main class="container py-5">
+
+  <h1 class="section-title">CSS — Design System & Layout</h1>
+  <p class="lead">CSS controls <strong>presentation</strong>: colors, typography, spacing, and responsive layout. This site uses a blue/black palette, CSS variables, and a card-based UI.</p>
+  <div class="row g-4">
+    <div class="col-lg-6">
+      <div class="card code-card">
+        <div class="card-header">Core variables</div>
+        <div class="card-body">
+<pre><code class="language-css">:root{ 
+  --blue:#1877F2; --ink:#0d1117; --ink-2:#0b0f14; 
+  --text:#f0f6fc; --muted:#9fb4d0; --radius:1.2rem;
+}</code></pre>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-6">
+      <div class="card info-card h-100">
+        <div class="card-body">
+          <h3 class="h6 text-secondary">Tips for Clean UI</h3>
+          <ul class="small mb-0">
+            <li>Use a consistent <strong>scale</strong> for spacing and font sizes.</li>
+            <li>Prefer <code>rem</code> and <code>clamp()</code> for responsive typography.</li>
+            <li>Use <strong>contrast</strong> (light text on dark background).</li>
+            <li>Animate hover/focus states to improve affordance.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+        <div class="d-flex gap-2 mt-4 justify-content-between flex-wrap"><a class="btn btn-outline-secondary" href="html.html">← HTML</a><a class="btn btn-primary" href="bootstrap.html">Bootstrap →</a></div>
+      </main>
+      <footer class="footer-app">
+        <div class="container d-flex flex-wrap gap-2 align-items-center justify-content-between">
+          <div>© <span id="year"></span> Nischal Acharya • Student ID: bi96db</div>
+          <div class="small text-muted">Blue/Black theme • Responsive • Accessible</div>
+        </div>
+      </footer>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+      <script src="assets/js/main.js"></script>
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark"><i class="fa-solid fa-code"></i></span>
+      <span class="brand-text">YourDev</span>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p class="fine">© <span id="year"></span> YourDev. Built with vanilla HTML/CSS/JS. No Bootstrap.</p>
+  </div>
+</footer>
+
+</body>
+</html>

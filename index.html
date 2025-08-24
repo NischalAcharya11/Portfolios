@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Modern Portfolio — No Bootstrap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" referrerpolicy="no-referrer" />
+    <script defer src="/assets/js/main.js"></script>
+
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/index.html">
+      <span class="brand-mark"><i class="fa-solid fa-code"></i></span>
+      <span class="brand-text">YourDev</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="/index.html#about">About</a>
+      <a href="/index.html#skills">Skills</a>
+      <a href="/index.html#projects">Projects</a>
+      <a href="/index.html#contact">Contact</a>
+      <div class="divider"></div>
+      <a href="/fullstack.html">Fullstack</a>
+      <a href="/html.html">HTML</a>
+      <a href="/css.html">CSS</a>
+      <a href="/bootstrap.html">Bootstrap</a>
+      <a href="/javascript.html">JavaScript</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn" id="menuToggle" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1><span class="accent">Modern</span> Web Portfolio</h1>
+        <p>Clean, responsive, and fast — redesigned from scratch without Bootstrap. Explore technologies, tutorials, and interactive mini‑projects.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects"><i class="fa-solid fa-rocket"></i> Explore Projects</a>
+          <a class="btn ghost" href="#contact"><i class="fa-solid fa-envelope"></i> Contact</a>
+        </div>
+        <div class="tech-strip">
+          <i class="fa-brands fa-html5" title="HTML5"></i>
+          <i class="fa-brands fa-css3-alt" title="CSS3"></i>
+          <i class="fa-brands fa-js" title="JavaScript"></i>
+          <i class="fa-brands fa-react" title="React"></i>
+          <i class="fa-brands fa-node" title="Node.js"></i>
+          <i class="fa-brands fa-git-alt" title="Git"></i>
+        </div>
+      </div>
+      <div class="hero-card" data-animate>
+        <div class="stat">
+          <span class="num" data-count="50">0</span>
+          <span class="label">+ Components</span>
+        </div>
+        <div class="stat">
+          <span class="num" data-count="100">0</span>
+          <span class="label">% Responsive</span>
+        </div>
+        <div class="stat">
+          <span class="num" data-count="0">0</span>
+          <span class="label">Frameworks</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container grid-2">
+      <div>
+        <h2>About</h2>
+        <p>Built fresh with semantic HTML, custom CSS variables, and a sprinkle of vanilla JavaScript for delightful interactions. No Bootstrap, just craft.</p>
+        <ul class="checklist">
+          <li><i class="fa-solid fa-circle-check"></i> Accessibility-first navigation</li>
+          <li><i class="fa-solid fa-circle-check"></i> Dark / Light mode toggle</li>
+          <li><i class="fa-solid fa-circle-check"></i> Optimized for GitHub Pages</li>
+        </ul>
+      </div>
+      <div class="card" data-animate>
+        <h3 class="mb-2">What you'll find</h3>
+        <p class="muted">We preserved your original content pages and gave them a fresh layout. Use the top nav to browse your topics.</p>
+        <div class="pill-row">
+          <span class="pill"><i class="fa-brands fa-html5"></i> HTML</span>
+          <span class="pill"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+          <span class="pill"><i class="fa-brands fa-js"></i> JavaScript</span>
+          <span class="pill"><i class="fa-solid fa-layer-group"></i> Fullstack</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="cards grid-3">
+        <div class="card" data-animate>
+          <i class="fa-brands fa-html5 big"></i>
+          <h3>Semantic HTML</h3>
+          <p>Clean markup with accessibility patterns like skip-links, proper landmarks, and headings.</p>
+        </div>
+        <div class="card" data-animate>
+          <i class="fa-brands fa-css3-alt big"></i>
+          <h3>Modern CSS</h3>
+          <p>Custom properties, grid & flexbox, fluid typography, and responsive design — no frameworks.</p>
+        </div>
+        <div class="card" data-animate>
+          <i class="fa-brands fa-js big"></i>
+          <h3>Vanilla JS</h3>
+          <p>Small, fast components: theme toggle, mobile nav, counters, and an interactive memory game.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="cards grid-3">
+        <a class="card link" href="/projects/memory/memory.html" data-animate>
+          <div class="card-thumb">
+            <i class="fa-solid fa-grid-2"></i>
+          </div>
+          <h3>Memory Flip Game</h3>
+          <p>Flip and match tech icons. Built with plain JS and CSS transitions.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card link" href="/fullstack.html" data-animate>
+          <div class="card-thumb"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Fullstack</h3>
+          <p>Preserved content. Redesigned layout, better readability.</p>
+          <span class="arrow">Open →</span>
+        </a>
+        <a class="card link" href="/javascript.html" data-animate>
+          <div class="card-thumb"><i class="fa-brands fa-js"></i></div>
+          <h3>JavaScript</h3>
+          <p>Tips, snippets, and fundamentals — same content, cleaner UI.</p>
+          <span class="arrow">Open →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="container grid-2">
+      <div>
+        <h2>Contact</h2>
+        <p>Have feedback or ideas? Reach out and let's iterate.</p>
+        <div class="contact-lines">
+          <div><i class="fa-solid fa-envelope"></i> you@example.com</div>
+          <div><i class="fa-brands fa-github"></i> github.com/yourhandle</div>
+        </div>
+      </div>
+      <form class="card form" onsubmit="event.preventDefault(); alert('Thanks! This demo form doesn\'t send yet.');">
+        <label>
+          <span>Name</span>
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea rows="4" placeholder="Your message..."></textarea>
+        </label>
+        <button class="btn primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark"><i class="fa-solid fa-code"></i></span>
+      <span class="brand-text">YourDev</span>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+    <p class="fine">© <span id="year"></span> YourDev. Built with vanilla HTML/CSS/JS. No Bootstrap.</p>
+  </div>
+</footer>
+
+</body>
+</html>
